@@ -13,18 +13,16 @@ public class Main {
         int temperature = -5;
         if (temperature < 5) {
             System.out.println("На улице " + temperature + " градусов, нужно надеть шапку");
-        }
-        if (temperature > 5) {
+        } else {
             System.out.println("На улице " + temperature + " градусов, можно идти без шапки");
         }
         //Task3
         System.out.println("Задание 3");
         int speed = 65;
         if (speed > 60) {
-            System.out.println("Если скорость " + speed + ", то придется заплатить штраф");
-        }
-        if (speed < 60) {
-            System.out.println("Если скорость " + speed + ", то можно ездить спокойно");
+            System.out.println("Если скорость " + speed + " км/ч, то придется заплатить штраф");
+        } else {
+            System.out.println("Если скорость " + speed + " км/ч, то можно ездить спокойно");
         }
         //Task4
         System.out.println("Задание 4");
@@ -47,7 +45,7 @@ public class Main {
         if (age2 < 5) {
             System.out.println("Если возраст ребенка равен " + age2 + ", то ему нельзя кататься на аттракционе");
         }
-        if (age2 > 5 && age2 <= 14) {
+        if (age2 >= 5 && age2 <= 14) {
             System.out.println("Если возраст ребенка равен " + age2 + ", то ему можно кататься на аттракционе в сопровождении взрослого");
         }
         if (age2 > 14) {
